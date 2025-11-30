@@ -1,0 +1,360 @@
+title,artist,mood,valence,tempo,mood_index,loudness
+Lose Yourself,Eminem,confident,0.88,0.90,0.95,0.88
+In Da Club,50 Cent,energetic,0.92,0.82,0.90,0.78
+All of Me,John Legend (Feat. T.I. - Rap),romantic,0.70,0.45,0.65,0.38
+The Next Episode,Dr. Dre (Feat. Snoop Dogg),confident,0.85,0.78,0.88,0.75
+Empire State of Mind,Jay-Z (Feat. Alicia Keys),confident,0.80,0.68,0.85,0.68
+Gold Digger,Kanye West (Feat. Jamie Foxx),joyful,0.95,0.85,0.92,0.82
+Stronger,Kanye West,confident,0.90,0.88,0.90,0.85
+Still D.R.E.,Dr. Dre (Feat. Snoop Dogg),chill,0.65,0.55,0.70,0.48
+Gangsta's Paradise,Coolio,sad,0.20,0.30,0.22,0.30
+I Like It,Cardi B (Feat. Bad Bunny & J Balvin),party,0.92,0.85,0.90,0.80
+Hotline Bling,Drake,romantic,0.55,0.48,0.60,0.45
+Thrift Shop,Macklemore & Ryan Lewis,energetic,0.88,0.72,0.80,0.62
+See You Again,Wiz Khalifa (Feat. Charlie Puth),hopeful,0.68,0.58,0.72,0.52
+Without Me,Eminem,angry,0.35,0.85,0.40,0.92
+A Sky Full of Stars,Coldplay (Feat. Avicii - Remix),joyful,0.85,0.75,0.80,0.65
+Blinding Lights,The Weeknd,energetic,0.78,0.90,0.88,0.85
+Starboy,The Weeknd (Feat. Daft Punk),confident,0.75,0.82,0.85,0.78
+Save Your Tears,The Weeknd,sad,0.25,0.40,0.28,0.35
+Die For You,The Weeknd,romantic,0.68,0.55,0.70,0.52
+Wap,Playboi Carti,angry,0.32,0.88,0.35,0.90
+Magnolia,Playboi Carti,confident,0.72,0.85,0.80,0.75
+Vamp Anthem,Playboi Carti,energetic,0.65,0.92,0.88,0.88
+Peaches,Justin Bieber (Feat. Daniel Caesar & Giveon),chill,0.60,0.50,0.62,0.45
+Sorry,Justin Bieber,joyful,0.88,0.78,0.85,0.68
+Love Yourself,Justin Bieber,relaxed,0.55,0.42,0.58,0.38
+Rockstar,Post Malone (Feat. 21 Savage),confident,0.70,0.80,0.82,0.75
+Circles,Post Malone,sad,0.38,0.52,0.45,0.42
+Havana,Camila Cabello (Feat. Young Thug),romantic,0.72,0.62,0.75,0.55
+Old Town Road,Lil Nas X (Remix),happy,0.90,0.75,0.85,0.68
+Sicko Mode,Travis Scott,energetic,0.68,0.88,0.85,0.82
+HUMBLE.,Kendrick Lamar,confident,0.75,0.82,0.88,0.78
+God's Plan,Drake,chill,0.55,0.48,0.58,0.45
+Mask Off,Future,dreamy,0.45,0.40,0.52,0.38
+Mo Bamba,Sheck Wes,angry,0.30,0.90,0.35,0.92
+Lucid Dreams,Juice WRLD,sad,0.22,0.32,0.25,0.30
+Bad Guy,Billie Eilish (Dark Pop/Hip-Hop),sad,0.35,0.65,0.40,0.55
+Sunflower,Post Malone & Swae Lee,happy,0.85,0.70,0.78,0.60
+Higher Love,Kygo & Whitney Houston (Dance/Pop-Hop),joyful,0.95,0.80,0.92,0.72
+Seven (Feat. Latto),Jungkook (Pop-Rap),energetic,0.78,0.85,0.88,0.75
+INDUSTRY BABY,Lil Nas X & Jack Harlow,confident,0.82,0.88,0.90,0.80
+Ransom,Lil Tecca,energetic,0.80,0.90,0.88,0.82
+Did It Again,Lil Tecca,confident,0.75,0.85,0.82,0.78
+Never Left,Lil Tecca,chill,0.65,0.55,0.68,0.48
+Highest In The Room,Travis Scott,dreamy,0.48,0.42,0.55,0.40
+SICKO MODE,Travis Scott,energetic,0.68,0.88,0.85,0.80
+Life Is Good,Future (Feat. Drake),confident,0.82,0.80,0.85,0.75
+Lemonade,Internet Money (Feat. Gunna & Don Toliver),relaxed,0.70,0.50,0.75,0.45
+Whats Poppin,Jack Harlow,confident,0.78,0.82,0.85,0.78
+First Class,Jack Harlow,joyful,0.92,0.75,0.88,0.65
+Better,Khalid,relaxed,0.60,0.45,0.62,0.38
+God's Plan,Drake,chill,0.55,0.48,0.58,0.45
+Hotline Bling,Drake,romantic,0.65,0.55,0.68,0.48
+Lucid Dreams,Juice WRLD,sad,0.22,0.32,0.25,0.30
+Falling,Trevor Daniel (Emo Rap/Pop),lonely,0.28,0.38,0.30,0.35
+Mood,24kGoldn (Feat. Iann Dior),happy,0.85,0.72,0.78,0.60
+Highest In The Room,The Weeknd,dreamy,0.45,0.40,0.52,0.35
+WAP,Cardi B (Feat. Megan Thee Stallion),confident,0.85,0.88,0.90,0.90
+HUMBLE.,Kendrick Lamar,confident,0.75,0.82,0.88,0.78
+Lose Yourself,Eminem,confident,0.88,0.90,0.95,0.88
+Blinding Lights,The Weeknd,energetic,0.78,0.90,0.88,0.85
+Hometown,창모 (Changmo),confident,0.78,0.85,0.88,0.80
+METEOR,창모 (Changmo),energetic,0.85,0.90,0.92,0.85
+Daytona,릴보이 (lIlBOI),confident,0.75,0.82,0.85,0.75
+Gondry,ASH ISLAND,sad,0.25,0.35,0.28,0.32
+Break!,pH-1,chill,0.60,0.50,0.62,0.45
+B-Day,Kid Milli,energetic,0.72,0.88,0.85,0.82
+아무노래 (Any Song),지코 (ZICO),party,0.95,0.82,0.90,0.78
+Okey Dokey,송민호 & 지코,energetic,0.88,0.72,0.80,0.68
+Forever,비와이 (BewhY),confident,0.82,0.85,0.90,0.85
+말해 Yes Or No,지코 (ZICO),confident,0.70,0.78,0.80,0.72
+Summer Hate,지코 (ZICO) (Feat. Rain),happy,0.85,0.70,0.78,0.60
+119,나플라 (nafla),confident,0.72,0.80,0.82,0.75
+Love Story,ASH ISLAND (Feat. 개코),romantic,0.65,0.52,0.68,0.45
+Under The Ground,개코 (Gaeko),sad,0.38,0.45,0.42,0.35
+Airbag,TABLO (Feat. 나얼),sad,0.20,0.30,0.22,0.28
+Rose,릴러말즈 (Leellamarz),dreamy,0.52,0.40,0.58,0.38
+Party (Shut Down),식케이 (Sik-K),party,0.90,0.85,0.88,0.80
+Fire,식케이 (Sik-K),energetic,0.82,0.88,0.90,0.85
+skip and kiss,식케이 (Sik-K),romantic,0.70,0.60,0.72,0.55
+Addict,식케이 (Sik-K),chill,0.62,0.52,0.65,0.48
+Gondry,ASH ISLAND,sad,0.25,0.35,0.28,0.32
+Daytona,릴보이 (lIlBOI),confident,0.75,0.82,0.85,0.75
+METEOR,창모 (Changmo),energetic,0.85,0.90,0.92,0.85
+아무노래 (Any Song),지코 (ZICO),party,0.95,0.82,0.90,0.78
+Okey Dokey,송민호 & 지코,energetic,0.88,0.72,0.80,0.68
+Forever,비와이 (BewhY),confident,0.82,0.85,0.90,0.85
+Summer Hate,지코 (ZICO) (Feat. Rain),happy,0.85,0.70,0.78,0.60
+Rose,릴러말즈 (Leellamarz),dreamy,0.52,0.40,0.58,0.38
+Airbag,TABLO (Feat. 나얼),sad,0.20,0.30,0.22,0.28
+Under The Ground,개코 (Gaeko),sad,0.38,0.45,0.42,0.35
+Hometown,창모 (Changmo),confident,0.78,0.85,0.88,0.80
+Stronger,Kanye West,confident,0.90,0.88,0.90,0.85
+Gold Digger,Kanye West (Feat. Jamie Foxx),joyful,0.95,0.85,0.92,0.82
+Runaway,Kanye West (Feat. Pusha T),sad,0.35,0.45,0.40,0.38
+N****s In Paris,Jay-Z & Kanye West,energetic,0.88,0.92,0.95,0.90
+Heartless,Kanye West,sad,0.28,0.40,0.32,0.35
+Flashing Lights,Kanye West (Feat. Dwele),dreamy,0.55,0.50,0.60,0.45
+Power,Kanye West,confident,0.82,0.80,0.88,0.80
+Bound 2,Kanye West,romantic,0.72,0.65,0.75,0.58
+Ransom,Lil Tecca,energetic,0.80,0.90,0.88,0.82
+Blinding Lights,The Weeknd,energetic,0.78,0.90,0.88,0.85
+HUMBLE.,Kendrick Lamar,confident,0.75,0.82,0.88,0.78
+Peaches,Justin Bieber (Feat. Daniel Caesar & Giveon),chill,0.60,0.50,0.62,0.45
+WAP,Cardi B (Feat. Megan Thee Stallion),confident,0.85,0.88,0.90,0.90
+Lose Yourself,Eminem,confident,0.88,0.90,0.95,0.88
+Lucid Dreams,Juice WRLD,sad,0.22,0.32,0.25,0.30
+Hot,Young Thug (Feat. Gunna),energetic,0.80,0.85,0.88,0.80
+Go Crazy,Young Thug & Chris Brown,party,0.92,0.78,0.90,0.75
+The London,Young Thug (Feat. J. Cole & Travis Scott),chill,0.65,0.55,0.68,0.48
+Pick Up The Phone,Travis Scott & Young Thug,dreamy,0.52,0.42,0.58,0.40
+Stronger,Kanye West,confident,0.90,0.88,0.90,0.85
+Runaway,Kanye West (Feat. Pusha T),sad,0.35,0.45,0.40,0.38
+Blinding Lights,The Weeknd,energetic,0.78,0.90,0.88,0.85
+HUMBLE.,Kendrick Lamar,confident,0.75,0.82,0.88,0.78
+WAP,Cardi B (Feat. Megan Thee Stallion),confident,0.85,0.88,0.90,0.90
+Lose Yourself,Eminem,confident,0.88,0.90,0.95,0.88
+Ransom,Lil Tecca,energetic,0.80,0.90,0.88,0.82
+Peaches,Justin Bieber (Feat. Daniel Caesar & Giveon),chill,0.60,0.50,0.62,0.45
+Lucid Dreams,Juice WRLD,sad,0.22,0.32,0.25,0.30
+Party (Shut Down),식케이 (Sik-K),party,0.90,0.85,0.88,0.80
+METEOR,창모 (Changmo),energetic,0.85,0.90,0.92,0.85
+title,artist,mood,valence,tempo,mood_index,loudness
+Dynamite,BTS,happy,0.90,0.70,0.82,0.65
+NewJeans,NewJeans,joyful,0.92,0.81,0.90,0.70
+Butter,BTS,confident,0.85,0.75,0.85,0.75
+God's Menu,Stray Kids,energetic,0.75,0.90,0.89,0.83
+Ditto,NewJeans,chill,0.52,0.45,0.55,0.42
+Spring Day,BTS,sad,0.25,0.35,0.25,0.35
+Love Dive,IVE,romantic,0.68,0.55,0.70,0.48
+Flower,JISOO,hopeful,0.72,0.60,0.75,0.55
+IU - LILAC,IU,happy,0.88,0.75,0.85,0.62
+DDU-DU DDU-DU,BLACKPINK,angry,0.35,0.85,0.38,0.90
+UNFORGIVEN,LE SSERAFIM,confident,0.80,0.78,0.82,0.78
+SEVENTEEN - Super,SEVENTEEN,energetic,0.70,0.92,0.95,0.80
+NCT DREAM - Candy,NCT DREAM,joyful,0.95,0.82,0.90,0.75
+Taeyeon - Weekend,Taeyeon,relaxed,0.65,0.45,0.65,0.35
+Crush - Rush Hour,Crush (Feat. j-hope),confident,0.78,0.70,0.80,0.70
+BIBI - BIBI Vengeance,BIBI,angry,0.30,0.88,0.32,0.95
+DEAN - D (Half Moon),DEAN,romantic,0.60,0.48,0.65,0.40
+Red Velvet - Psycho,Red Velvet,dreamy,0.48,0.45,0.58,0.35
+BTS - Life Goes On,BTS,calm,0.45,0.35,0.42,0.30
+Girls' Generation - FOREVER 1,Girls' Generation,joyful,0.90,0.78,0.90,0.72
+BIGBANG - Still Life,BIGBANG,sad,0.20,0.30,0.20,0.28
+ZICO - Any Song,ZICO,party,0.95,0.82,0.90,0.78
+J-Hope - Arson,j-hope,stressed,0.35,0.75,0.28,0.82
+EXO - The First Snow,EXO,lonely,0.22,0.40,0.25,0.32
+G-IDLE - TOMBOY,(G)I-DLE,confident,0.82,0.80,0.85,0.77
+IU - Good Day,IU,hopeful,0.75,0.65,0.78,0.58
+AKMU - NAKKA,AKMU,chill,0.58,0.52,0.60,0.45
+MAMAMOO - HIP,MAMAMOO,energetic,0.72,0.88,0.90,0.85
+Twice - Fancy,TWICE,happy,0.88,0.72,0.80,0.60
+title,artist,mood,valence,tempo,mood_index,loudness
+Canon in D,Pachelbel,peaceful,0.52,0.35,0.60,0.25
+"Piano Sonata No. 16, K. 545",Mozart,happy,0.90,0.72,0.83,0.60
+Symphony No. 5 in C Minor,Beethoven,angry,0.30,0.88,0.35,0.95
+Clair de Lune,Debussy,dreamy,0.50,0.40,0.60,0.30
+Four Seasons: Spring,Vivaldi,joyful,0.95,0.82,0.92,0.70
+Nocturne in E-flat Major,Chopin,romantic,0.62,0.50,0.72,0.42
+Requiem: Dies Irae,Mozart,stressed,0.35,0.78,0.25,0.85
+Peer Gynt: Morning Mood,Grieg,calm,0.45,0.32,0.45,0.32
+The Ride of the Valkyries,Wagner,energetic,0.75,0.95,0.90,0.85
+Gymnopédie No. 1,Satie,relaxed,0.60,0.40,0.62,0.35
+Ave Maria,Schubert,hopeful,0.70,0.60,0.70,0.50
+Adagio for Strings,Barber,sad,0.25,0.35,0.25,0.35
+Goldberg Variations,Bach,chill,0.55,0.42,0.55,0.45
+Hungarian Dance No. 5,Brahms,confident,0.80,0.75,0.80,0.75
+Liebestraum No. 3,Liszt,lonely,0.25,0.45,0.28,0.35
+Toccata and Fugue in D Minor,Bach,angry,0.32,0.85,0.35,0.90
+Waltz of the Flowers,Tchaikovsky,joyful,0.90,0.80,0.90,0.70
+Pomp and Circumstance,Elgar,confident,0.85,0.70,0.85,0.72
+The Blue Danube,Strauss II,happy,0.88,0.78,0.85,0.68
+Cello Suite No. 1,Bach,peaceful,0.50,0.30,0.60,0.20
+title,artist,mood,valence,tempo,mood_index,loudness
+Happy,Pharrell Williams,happy,0.95,0.70,0.82,0.60
+Drivers License,Olivia Rodrigo,sad,0.20,0.35,0.22,0.30
+Watermelon Sugar,Harry Styles,joyful,0.90,0.80,0.90,0.70
+Believer,Imagine Dragons,energetic,0.75,0.90,0.89,0.85
+Thinking Out Loud,Ed Sheeran,romantic,0.60,0.48,0.70,0.40
+Bad Guy,Billie Eilish,bored,0.45,0.45,0.35,0.45
+Lovely,Billie Eilish & Khalid,lonely,0.25,0.40,0.28,0.35
+Levitating,Dua Lipa,confident,0.85,0.72,0.85,0.75
+Stay,The Kid LAROI & Justin Bieber,hopeful,0.72,0.62,0.75,0.55
+Shallow,Lady Gaga & Bradley Cooper,calm,0.42,0.30,0.42,0.32
+Someone You Loved,Lewis Capaldi,sad,0.25,0.32,0.25,0.32
+Good 4 u,Olivia Rodrigo,angry,0.32,0.85,0.35,0.90
+As It Was,Harry Styles,chill,0.55,0.40,0.52,0.42
+Perfect,Ed Sheeran,romantic,0.68,0.55,0.72,0.45
+Without Me,Halsey,stressed,0.38,0.72,0.25,0.80
+Take Me To Church,Hozier,dreamy,0.55,0.42,0.60,0.38
+Wake Me Up,Avicii,energetic,0.70,0.95,0.92,0.82
+Let It Go,Idina Menzel,confident,0.88,0.78,0.88,0.78
+Riptide,Vance Joy,relaxed,0.65,0.48,0.62,0.35
+Get Lucky,Daft Punk (Feat. Pharrell Williams),happy,0.88,0.75,0.85,0.65
+title,artist,mood,valence,tempo,mood_index,loudness
+EASY,LE SSERAFIM,confident,0.8,0.7,0.8,0.7
+Super Lady,아이들((G)I-DLE),energetic,0.7,0.9,0.9,0.8
+Love 119,RIIZE,romantic,0.6,0.5,0.7,0.4
+밤양갱,비비(BIBI),dreamy,0.5,0.4,0.6,0.3
+Magnetic,ILLIT,happy,0.9,0.7,0.8,0.6
+첫 만남은 계획대로 되지 않아,TWS,joyful,0.9,0.8,0.9,0.7
+Drama,aespa,energetic,0.7,0.9,0.9,0.8
+Get A Guitar,RIIZE,chill,0.5,0.4,0.5,0.4
+Seven (Feat. Latto),정국,confident,0.8,0.7,0.8,0.7
+Spicy,aespa,confident,0.8,0.7,0.8,0.7
+Ditto,NewJeans,relaxed,0.6,0.4,0.6,0.3
+Hype Boy,NewJeans,joyful,0.9,0.8,0.9,0.7
+ETA,NewJeans,energetic,0.7,0.9,0.9,0.8
+I AM,IVE,confident,0.8,0.7,0.8,0.7
+Kitsch,IVE,confident,0.8,0.7,0.8,0.7
+퀸카 (Queencard),아이들((G)I-DLE),confident,0.8,0.7,0.8,0.7
+Perfect Night,LE SSERAFIM,party,0.8,0.7,0.8,0.7
+Standing Next to You,정국,energetic,0.7,0.9,0.9,0.8
+You & Me,제니(JENNIE),romantic,0.6,0.5,0.7,0.4
+FAST FORWARD,전소미,energetic,0.7,0.9,0.9,0.8
+Love Lee,악뮤(AKMU),happy,0.9,0.7,0.8,0.6
+Chill Kill,Red Velvet (레드벨벳),sad,0.2,0.3,0.2,0.3
+After LIKE,IVE,joyful,0.9,0.8,0.9,0.7
+Pink Venom,BLACKPINK,confident,0.8,0.7,0.8,0.7
+Candy,NCT DREAM,happy,0.9,0.7,0.8,0.6
+Fighting (Feat. 이영지),부석순 (SEVENTEEN),hopeful,0.7,0.6,0.7,0.5
+Attention,NewJeans,chill,0.5,0.4,0.5,0.4
+ASAP,NewJeans,relaxed,0.6,0.4,0.6,0.3
+AQUAMARINE,ASH ISLAND,sad,0.2,0.3,0.2,0.3
+Smoke (Prod. Dynamic Duo),다이나믹 듀오,energetic,0.7,0.9,0.9,0.8
+title,artist,mood,valence,tempo,mood_index,loudness
+Not Like Us,Kendrick Lamar,angry,0.3,0.8,0.3,0.9
+Carnival,¥$ (Kanye West & Ty Dolla $ign),confident,0.8,0.7,0.8,0.7
+FE!N (Feat. Playboi Carti),Travis Scott,energetic,0.7,0.9,0.9,0.8
+Stickin' Out 'Em Up,Metro Boomin & Future,confident,0.8,0.7,0.8,0.7
+Rich Flex,Drake & 21 Savage,confident,0.8,0.7,0.8,0.7
+First Class,Jack Harlow,joyful,0.9,0.8,0.9,0.7
+Puffin on Zootiez,Future,dreamy,0.5,0.4,0.6,0.3
+The Box,Roddy Ricch,chill,0.5,0.4,0.5,0.4
+Savage Remix,Megan Thee Stallion (Feat. Beyoncé),confident,0.8,0.7,0.8,0.7
+Rockstar,Post Malone (Feat. 21 Savage),confident,0.8,0.7,0.8,0.7
+HUMBLE.,Kendrick Lamar,confident,0.8,0.7,0.8,0.7
+God's Plan,Drake,relaxed,0.6,0.4,0.6,0.3
+Mask Off,Future,dreamy,0.5,0.4,0.6,0.3
+Life Is Good,Future (Feat. Drake),confident,0.8,0.7,0.8,0.7
+Lose Yourself,Eminem,energetic,0.7,0.9,0.9,0.8
+In Da Club,50 Cent,energetic,0.7,0.9,0.9,0.8
+Still D.R.E.,Dr. Dre (Feat. Snoop Dogg),chill,0.5,0.4,0.5,0.4
+Empire State of Mind,Jay-Z (Feat. Alicia Keys),confident,0.8,0.7,0.8,0.7
+Gold Digger,Kanye West (Feat. Jamie Foxx),joyful,0.9,0.8,0.9,0.7
+Sunflower,Post Malone & Swae Lee,happy,0.9,0.7,0.8,0.6
+Lucid Dreams,Juice WRLD,sad,0.2,0.3,0.2,0.3
+WAP,Cardi B (Feat. Megan Thee Stallion),confident,0.8,0.7,0.8,0.7
+Stronger,Kanye West,confident,0.8,0.7,0.8,0.7
+Sicko Mode,Travis Scott,energetic,0.7,0.9,0.9,0.8
+Circles,Post Malone,sad,0.2,0.3,0.2,0.3
+Ransom,Lil Tecca,energetic,0.7,0.9,0.9,0.8
+Lemonade,Internet Money (Feat. Gunna & Don Toliver),relaxed,0.6,0.4,0.6,0.3
+Die For You,The Weeknd,romantic,0.6,0.5,0.7,0.4
+Starboy,The Weeknd (Feat. Daft Punk),confident,0.8,0.7,0.8,0.7
+Runaway,Kanye West (Feat. Pusha T),sad,0.2,0.3,0.2,0.3
+title,artist,mood,valence,tempo,mood_index,loudness
+She Know,ASH ISLAND,chill,0.5,0.4,0.5,0.4
+I Feel Like,릴보이(lIlBOI),confident,0.8,0.7,0.8,0.7
+이혼서류 (Divorce Papers),창모(Changmo),sad,0.2,0.3,0.2,0.3
+나와 (COME HERE),다이나믹 듀오,confident,0.8,0.7,0.8,0.7
+JUMP,지코(ZICO),energetic,0.7,0.9,0.9,0.8
+Day Off,pH-1 (Feat. 릴러말즈),relaxed,0.6,0.4,0.6,0.3
+Bad Habits,BIG Naughty (서동현),romantic,0.6,0.5,0.7,0.4
+STAY THE NIGHT,식케이(Sik-K),chill,0.5,0.4,0.5,0.4
+Smoke (Prod. Dynamic Duo),다이나믹 듀오,energetic,0.7,0.9,0.9,0.8
+17,ASH ISLAND,sad,0.2,0.3,0.2,0.3
+B-Day,Kid Milli (Feat. Coogie),energetic,0.7,0.9,0.9,0.8
+S-Class,BE'O (비오),confident,0.8,0.7,0.8,0.7
+Summer Hate,지코 (ZICO) (Feat. Rain),happy,0.9,0.7,0.8,0.6
+METEOR,창모(Changmo),energetic,0.7,0.9,0.9,0.8
+아무노래 (Any Song),지코(ZICO),party,0.9,0.8,0.9,0.7
+미안해,호미들(Homies),angry,0.3,0.8,0.3,0.9
+Gondry,ASH ISLAND,dreamy,0.5,0.4,0.6,0.3
+AQUAMARINE,ASH ISLAND,sad,0.2,0.3,0.2,0.3
+Daytona,릴보이(lIlBOI),confident,0.8,0.7,0.8,0.7
+Drive,릴러말즈(Leellamarz),chill,0.5,0.4,0.5,0.4
+title,artist,mood,valence,tempo,mood_index,loudness
+Sold Out,양홍원(Young B),confident,0.8,0.7,0.8,0.7
+IndiGO,JUSTHIS (Feat. 양홍원),energetic,0.7,0.9,0.9,0.8
+92,양홍원(Young B),chill,0.5,0.4,0.5,0.4
+아침에 (In The Morning),양홍원(Young B),relaxed,0.6,0.4,0.6,0.3
+단절,양홍원(Young B),sad,0.2,0.3,0.2,0.3
+The Maze,양홍원(Young B),dreamy,0.5,0.4,0.6,0.3
+제설,양홍원(Young B),confident,0.8,0.7,0.8,0.7
+레인 드롭 (Rain Drop),양홍원(Young B),sad,0.2,0.3,0.2,0.3
+Teenage Dropout (Prod. IOF),양홍원(Young B),energetic,0.7,0.9,0.9,0.8
+title,artist,mood,valence,tempo,mood_index,loudness
+좋니,윤종신,sad,0.2,0.3,0.2,0.3
+사랑에 연습이 있었다면,임재현,sad,0.2,0.3,0.2,0.3
+헤어지지 못하는 여자 떠나가지 못하는 남자,리쌍 (Feat. 정인),lonely,0.2,0.4,0.2,0.3
+취중진담,김동률,romantic,0.6,0.5,0.7,0.4
+오래된 노래,스탠딩 에그,peaceful,0.5,0.3,0.6,0.2
+사랑했지만,김광석,sad,0.2,0.3,0.2,0.3
+발걸음,에메랄드 캐슬,hopeful,0.7,0.6,0.7,0.5
+이 소설의 끝을 다시 써보려 해,한동근,sad,0.2,0.3,0.2,0.3
+야생화,박효신,lonely,0.2,0.4,0.2,0.3
+응급실,izi,sad,0.2,0.3,0.2,0.3
+너를 만나,폴킴,romantic,0.6,0.5,0.7,0.4
+어떻게 이별까지 사랑하겠어 널 사랑하는 거지,악동뮤지션(AKMU),sad,0.2,0.3,0.2,0.3
+사랑합니다,김범수,romantic,0.6,0.5,0.7,0.4
+Rainy Day,펀치,lonely,0.2,0.4,0.2,0.3
+밤편지,아이유(IU),peaceful,0.5,0.3,0.6,0.2
+Aqua Man,빈지노(Beenzino),chill,0.5,0.4,0.5,0.4
+Dali Van Picasso,빈지노(Beenzino),confident,0.8,0.7,0.8,0.7
+Break,빈지노(Beenzino),energetic,0.7,0.9,0.9,0.8
+Always Awake,빈지노(Beenzino),dreamy,0.5,0.4,0.6,0.3
+If I Die Tomorrow,빈지노(Beenzino),relaxed,0.6,0.4,0.6,0.3
+Boogie On & On,빈지노(Beenzino),chill,0.5,0.4,0.5,0.4
+Life In Color,빈지노(Beenzino),happy,0.9,0.7,0.8,0.6
+Monsta,빈지노(Beenzino),confident,0.8,0.7,0.8,0.7
+January,빈지노(Beenzino) (Feat. YDG),romantic,0.6,0.5,0.7,0.4
+Nike Shoes,빈지노(Beenzino) (Feat. 다이나믹 듀오),confident,0.8,0.7,0.8,0.7
+NOWITZKI,빈지노(Beenzino),chill,0.5,0.4,0.5,0.4
+여행 (Trips),빈지노(Beenzino),joyful,0.9,0.8,0.9,0.7
+OKGO,빈지노(Beenzino),energetic,0.7,0.9,0.9,0.8
+All I Want for Christmas Is You,Mariah Carey,joyful,0.9,0.8,0.9,0.7
+Last Christmas,Wham!,sad,0.2,0.3,0.2,0.3
+Mistletoe,Justin Bieber,romantic,0.6,0.5,0.7,0.4
+Santa Tell Me,Ariana Grande,happy,0.9,0.7,0.8,0.6
+Jingle Bell Rock,Bobby Helms,energetic,0.7,0.9,0.9,0.8
+It's Beginning to Look a Lot Like Christmas,Michael Bublé,peaceful,0.5,0.3,0.6,0.2
+Underneath the Tree,Kelly Clarkson,energetic,0.7,0.9,0.9,0.8
+Sleigh Ride,The Ronettes,joyful,0.9,0.8,0.9,0.7
+Driving Home for Christmas,Chris Rea,relaxed,0.6,0.4,0.6,0.3
+This Christmas,태연 (Taeyeon),sad,0.2,0.3,0.2,0.3
+Feliz Navidad,José Feliciano,party,0.9,0.8,0.9,0.7
+징글벨 (Jingle Bells),Bing Crosby & The Andrews Sisters,happy,0.9,0.7,0.8,0.6
+Holly Jolly Christmas,Burl Ives,joyful,0.9,0.8,0.9,0.7
+White Christmas,Bing Crosby,romantic,0.6,0.5,0.7,0.4
+Winter Wonderland,Darlene Love,happy,0.9,0.7,0.8,0.6
+title,artist,mood,valence,tempo,mood_index,loudness
+Wonderwall,Oasis,romantic,0.6,0.5,0.7,0.4
+Don't Look Back in Anger,Oasis,confident,0.8,0.7,0.8,0.7
+Champagne Supernova,Oasis,dreamy,0.5,0.4,0.6,0.3
+Live Forever,Oasis,hopeful,0.7,0.6,0.7,0.5
+Supersonic,Oasis,energetic,0.7,0.9,0.9,0.8
+Slide Away,Oasis,sad,0.2,0.3,0.2,0.3
+Roll With It,Oasis,energetic,0.7,0.9,0.9,0.8
+Some Might Say,Oasis,joyful,0.9,0.8,0.9,0.7
+Acquiesce,Oasis,confident,0.8,0.7,0.8,0.7
+The Masterplan,Oasis,peaceful,0.5,0.3,0.6,0.2
+She's Electric,Oasis,happy,0.9,0.7,0.8,0.6
+Little By Little,Oasis,relaxed,0.6,0.4,0.6,0.3
+Go Let It Out,Oasis,chill,0.5,0.4,0.5,0.4
+title,artist,mood,valence,tempo,mood_index,loudness
+만약에 말야,조항조,sad,0.2,0.3,0.2,0.3
+사랑했지만,김광석,lonely,0.2,0.4,0.2,0.3
+이 밤의 끝을 잡고,솔리드,romantic,0.6,0.5,0.7,0.4
+벌써 일년,브라운 아이즈,sad,0.2,0.3,0.2,0.3
+기억의 습작,전람회,dreamy,0.5,0.4,0.6,0.3
+캔디,H.O.T.,happy,0.9,0.7,0.8,0.6
+내 남자 친구에게,핑클,joyful,0.9,0.8,0.9,0.7
+사랑의 바보,더 넛츠,romantic,0.6,0.5,0.7,0.4
+비의 랩소디,최재훈,sad,0.2,0.3,0.2,0.3
+낭만고양이,체리필터,energetic,0.7,0.9,0.9,0.8
+말해줘,지누션 (Feat. 엄정화),party,0.9,0.8,0.9,0.7
+난 행복해,이소라,peaceful,0.5,0.3,0.6,0.2
+아름다운 구속,김종서,hopeful,0.7,0.6,0.7,0.5
+그대에게,N.EX.T,confident,0.8,0.7,0.8,0.7
